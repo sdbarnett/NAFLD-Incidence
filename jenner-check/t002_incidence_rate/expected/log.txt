@@ -1,0 +1,77 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA b
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote b (40 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT aefmt defined (1 ranges).
+NOTE: DATA Long_N
+
+
+NOTE: Read 40 rows from b.
+NOTE: Wrote Long_N (40 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Long_D
+
+
+NOTE: Read 40 rows from b.
+NOTE: Wrote Long_D (40 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table _temp created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table N created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table D created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+WARNING: Variable cc_new already exists on file WORK.PT1.
+NOTE: Table PT1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table PT2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA PT3
+
+
+NOTE: Read 3 rows from pt2.
+NOTE: Wrote PT3 (3 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=pt3
+
+NOTE: Read 3 rows from pt3.
+NOTE: Wrote pt3 (3 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=pt3
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/r_cb1b3bf25c3e439aa1bc5800d8a1c7cd/work/266c41a2-1e10-4f95-b996-4979f3480896/pt3ta.avro.
+NOTE: PROC PRINT data=pt3ta
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: PROC TRANSPOSE data=pt3
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/r_cb1b3bf25c3e439aa1bc5800d8a1c7cd/work/266c41a2-1e10-4f95-b996-4979f3480896/pt3tb.avro.
+NOTE: PROC PRINT data=pt3tb
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables

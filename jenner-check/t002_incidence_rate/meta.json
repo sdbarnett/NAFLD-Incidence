@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_incidence_rate",
+  "source_file": "Final Incidence RT NAFLD.sas",
+  "source_blob_sha": "7027793e55bf7526f3b2889f6a3a0188668a2507",
+  "source_commit": "f14b323ce6fed88eb27d29be9f05571ff4956915",
+  "notes": "The 'PT rate calculator' block: long-format event/person-time reshape via ARRAY+VNAME, PROC SQL group-by aggregation and self-join, and the Poisson-normal incidence-rate-with-CI formula (rate=n/pt*1000, CI=n +/- 1.96*sqrt(n)), followed by PROC TRANSPOSE + PROC PRINT reporting -- all the author's own logic, unmodified. Dataset b (the fully derived analysis cohort, ~550 lines upstream in the original) is replaced with a 40-row fully synthetic dataset carrying only the 3 columns this block reads: hcc, hcc_timeyrs, cc_new. The WARNING about cc_new already existing on WORK.PT1 (and the resulting exit_code=1) is inherent to the author's own SELECT N.&DV, N.* ... pattern, not an artifact of the substitution."
+}

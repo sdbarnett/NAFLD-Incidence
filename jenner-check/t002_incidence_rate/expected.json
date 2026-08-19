@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T16:10:00Z",
+  "_captured_run_id": "r_cb1b3bf25c3e439aa1bc5800d8a1c7cd",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table PT1 created.",
+    "NOTE: Table PT2 created.",
+    "WARNING: Variable cc_new already exists on file WORK.PT1.",
+    "PROC PRINT completed: 1 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": []}
+}

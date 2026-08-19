@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T16:00:00Z",
+  "_captured_run_id": "r_3da633b7f6db4cc983b2617db470dd1c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA a1",
+    "NOTE: FORMAT sexfmt defined (2 ranges).",
+    "NOTE: FORMAT yesnofmt defined (3 ranges).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "Invalid data"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

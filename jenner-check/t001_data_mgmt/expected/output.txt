@@ -1,0 +1,53 @@
+count(*)
+--------
+      20
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+Viral_hep    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+ No                 16     80.00           16        80.00
+Yes                  4     20.00           20       100.00
+
+                                 Cumulative    Cumulative
+ALD    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+ No           19     95.00           19        95.00
+Yes            1      5.00           20       100.00
+
+                                                Cumulative    Cumulative
+otherliverdiseases    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+ No                          18     90.00           18        90.00
+Yes                           2     10.00           20       100.00
+
+                                            Cumulative    Cumulative
+HCC_prior_excl    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+ No                      20    100.00           20       100.00
+
+                                                   Cumulative    Cumulative
+Enrollment_12mth_flag    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+ No                             20    100.00           20       100.00
+                                                   The FREQ Procedure
+
+Viral_hep    ALD    otherliverdiseases    HCC_prior_excl    Enrollment_12mth_flag    Frequency    Percent    Cumulative    Cumulative
+                                                                                                              Frequency       Percent
+-------------------------------------------------------------------------------------------------------------------------------------
+ No           No     No                    No                No                             14     70.00            14        70.00
+ No           No    Yes                    No                No                              1      5.00            15        75.00
+ No          Yes     No                    No                No                              1      5.00            16        80.00
+Yes           No     No                    No                No                              3     15.00            19        95.00
+Yes           No    Yes                    No                No                              1      5.00            20       100.00
+
+Total Frequency = 20
+
+                                                  The MEANS Procedure
+
+ Variable  Label                             N        Mean     Std Dev
+ ---------------------------------------------------------------------
+ Age       Age, yrs                         20        46.8        17.2
+ Charlson  Charlson Comorbidity Score       20         1.8         2.1
+ ---------------------------------------------------------------------
+
