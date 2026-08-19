@@ -1,0 +1,10 @@
+by cc_new N, Person Years
+
+  Obs  varnum  _NAME_  _0__No_CC  _1__CC__6mths  _2__CC___6mths
+    1     HCC  n_pt    5~113.03   2~33.43        0~34.16
+
+by cc_new Rate per 1,000 PY
+
+  Obs  varnum    _NAME_         _0__No_CC   _1__CC__6mths  _2__CC___6mths
+    1     HCC  rate_U_L  44.24~5.46~83.01  59.83~0~142.74  0~0~0
+

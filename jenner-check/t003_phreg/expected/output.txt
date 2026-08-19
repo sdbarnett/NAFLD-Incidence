@@ -1,0 +1,60 @@
+      The PHREG Procedure      
+       Model Information       
+
+Data Set            WORK.B9    
+Dependent Variable  hcc_timeyrs
+Censoring Variable  hcc        
+Censoring Value(s)  0          
+Ties Handling       BRESLOW    
+
+Number of Observations Read        60
+Number of Observations Used        60
+
+               Class Level Information               
+
+                                    Design Variables
+Class                Value                           
+-------------------  ------------  --------  --------
+sex1                 1                    1          
+                     2                    0          
+dm_uncomplicated     0                    1          
+                     1                    0          
+nafld_indexyear_cat  1. 2006-2010         0         0
+                     2. 2011-2015         1         0
+                     3. 2016-2021         0         1
+cc                   0                    1          
+                     1                    0          
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      60        10        50             83.33
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               50.948           50.948
+AIC                    50.948           50.948
+SBC                    50.948           50.948
+
+                                               Analysis of Maximum Likelihood Estimates                                                
+
+Parameter                                DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+-------------------  ------------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+age                                       1   0.14516         0.07807      3.4572      0.0630         1.156         0.992         1.347
+sex1                 1                    1  -0.16891         5.73748      0.0009      0.9765         0.845         0.000     64624.068
+sex1                 2                    1   0.16891         5.73748      0.0009      0.9765         1.184         0.000     90595.239
+charlson                                  1   0.91503         0.95211      0.9236      0.3365         2.497         0.386        16.137
+cc                   0                    1   0.23928         5.99549      0.0016      0.9682         1.270         0.000    161171.307
+cc                   1                    1  -0.23928         5.99549      0.0016      0.9682         0.787         0.000     99873.074
+dm_uncomplicated     0                    1   0.64375         7.19997      0.0080      0.9288         1.904         0.000   2559789.552
+dm_uncomplicated     1                    1  -0.64375         7.19997      0.0080      0.9288         0.525         0.000    706393.739
+nafld_indexyear_cat  2. 2011-2015         1   0.27268         0.67548      0.1630      0.6865         1.313         0.350         4.936
+nafld_indexyear_cat  3. 2016-2021         1  -2.88454         4.65965      0.3832      0.5359         0.056         0.000       517.083
+

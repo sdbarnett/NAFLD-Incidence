@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T16:20:00Z",
+  "_captured_run_id": "r_phreg_capture",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PHREG data=b9",
+    "NOTE: DATA b9",
+    "NOTE: Wrote b9 (60 rows, 9 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

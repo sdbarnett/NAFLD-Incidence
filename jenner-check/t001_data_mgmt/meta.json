@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_mgmt",
+  "source_file": "Final Incidence RT NAFLD.sas",
+  "source_blob_sha": "7027793e55bf7526f3b2889f6a3a0188668a2507",
+  "source_commit": "f14b323ce6fed88eb27d29be9f05571ff4956915",
+  "notes": "Formats block + DATA MGMT derivation (age categories, exclusion flags, viral-hep/non-liver-cancer combo flags, Charlson comorbidity score) plus the author's own CONSORT PROC FREQ/MEANS calls, unmodified. The original PROC IMPORT of a restricted-access longitudinal claims extract (network CSV path) is replaced with a 20-row fully synthetic DATALINES cohort shaped to the columns the DATA MGMT step reads. Date fields are read as character tokens and converted via INPUT(...,??mmddyy10.) rather than an inline date informat in the free-format INPUT list, to route around a Jenner list-input pointer-desync bug filed separately upstream (not part of this bundle)."
+}

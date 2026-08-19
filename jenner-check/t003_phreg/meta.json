@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_phreg",
+  "source_file": "Final Incidence RT NAFLD.sas",
+  "source_blob_sha": "7027793e55bf7526f3b2889f6a3a0188668a2507",
+  "source_commit": "f14b323ce6fed88eb27d29be9f05571ff4956915",
+  "notes": "The multivariable PROC PHREG Cox model (original lines 584-587): CLASS statement with format-driven reference levels, MODEL hcc_timeyrs*hcc(0)=..., and two HAZARDRATIO statements for the continuous covariates -- the author's own model specification, unmodified. Dataset b9 (the fully derived analysis cohort, ~570 lines upstream in the original) is replaced with a 60-row fully synthetic cohort carrying only the columns the model reads: hcc_timeyrs, age, sex1, charlson, cc, dm_uncomplicated, hcc, nafld_indexyear_cat."
+}
